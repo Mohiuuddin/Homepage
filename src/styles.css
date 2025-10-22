@@ -1,0 +1,113 @@
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+:root {
+  font-size: 10px;
+}
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+
+.about {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 5rem 10rem;
+  background-color: transparent;
+  align-items: center; 
+  /* background: linear-gradient(to top, #0891B2 80%, transparent 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 75%, 0% 100%); */
+}
+
+.about::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #0891B2 80%, transparent 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 55%, 0% 100%);
+  z-index: -1; 
+}
+
+.aboutImgDiv {
+  flex: 2 1 0;
+  position: relative;
+}
+
+.aboutTextDiv {
+  flex: 1 1 0;
+  color: #000;
+  background-color: #fff;
+  padding: 2rem 2rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.aboutTitle{
+  font-size: 2.5rem;
+}
+
+.aboutText{
+  font-size: 1.8rem;
+  text-align: justify;
+}
+
+.aboutImg {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  z-index: 1;
+}
+
+.name {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+  color: white;
+  font-size: 2.5rem;
+  z-index: 2;
+}
+
