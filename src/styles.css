@@ -58,8 +58,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 5rem 10rem;
   background-color: transparent;
   align-items: center; 
-  /* background: linear-gradient(to top, #0891B2 80%, transparent 100%);
-  clip-path: polygon(0 0, 100% 0, 100% 75%, 0% 100%); */
+ 
 }
 
 .about::before{
@@ -129,8 +128,6 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .gridItem{
-  /* padding: 1rem; */
-  /* border-radius: 8px; */
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   background: white;
   display: flex;
@@ -206,5 +203,245 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 2.5rem;
   font-weight: bolder;
 }
+
+
+
+@media (max-width: 1335px) {
+  .gridItem img {
+    max-height: 400px;
+  }
+}
+
+
+@media (max-width: 1220px) {
+  .aboutTitle {
+    font-size: 2rem;
+  }
+  .aboutText {
+    font-size: 1.6rem;
+  }
+
+  .gridItem img {
+    max-height: 400px;
+  }
+
+  .contact {
+    gap: 4rem;
+  }
+
+  .contactMe {
+    flex: 1.8 1 0;
+  }
+
+  .contactImgDiv {
+    flex: 1.2 1 0;
+  }
+
+  .contactImgDiv img {
+    max-width: 40rem;
+  }
+
+  .contactTitle {
+    font-size: 2rem;
+  }
+
+  .contactText, .address, .phone, .email, .peakyBlinders {
+    font-size: 1.6rem;
+  }
+
+  .contactText {
+    margin-bottom: 0.5rem;
+  }
+
+  .address, .phone, .email {
+    margin: 1rem 0;
+  }
+}
+
+
+@media (max-width: 1100px) {
+  .aboutTitle {
+    font-size: 1.6rem;
+  }
+  .aboutText {
+    font-size: 1.4rem;
+  }
+
+  .aboutImgDiv {
+    flex: 1.6 1 0;
+    position: relative;
+  }
+
+  .aboutTextDiv {
+    flex: 1.4 1 0;
+  }
+}
+
+
+@media (max-width: 950px) {
+  .about {
+    padding: 5rem 5rem;
+    flex-direction: column;
+    position: relative;
+  }
+
+  .aboutImgDiv {
+    position: relative;
+    width: 100%;
+  }
+
+  .aboutImg {
+    position: absolute;
+    top: -2rem;
+    left: 10rem;
+    z-index: 5;
+    width: 30%;
+    height: 250px;
+  }
+
+  .aboutTextDiv {
+    padding: 5rem 2rem;
+    width: 40rem;
+    margin-top: 5rem;
+  }
+
+  .aboutTitle {
+    margin-left: 22rem;
+  }
+  .aboutText {
+    margin-left: 18rem;
+  }
+
+  .name {
+    z-index: 7;
+    top: -1rem;
+    left: 50%;
+  }
+
+  .galleryGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 850px) {
+  .gallery {
+    padding: 5rem 5rem;
+  }
+
+  .contact {
+    gap: 4rem;
+    padding: 5rem 5rem;
+  }
+
+  .contactMe {
+    flex: 2.2 1 0;
+  }
+  .contactImgDiv {
+    flex: 0.8 1 0;
+  }
+  .contactImgDiv img {
+    max-width: 20rem;
+  }
+
+  .contactTitle {
+    font-size: 2rem;
+  }
+
+  .contactText, .address, .phone, .email, .peakyBlinders {
+    font-size: 1.4rem;
+  }
+
+  .address, .phone, .email {
+    margin: 0.5rem 0;
+  }
+}
+
+@media (max-width: 700px) and (min-width: 350px) {
+  .about {
+    flex-direction: column;
+    justify-items: center;
+    padding: 2rem 1rem;
+    position: relative;
+  }
+
+  .aboutImgDiv {
+    width: 100%;
+    position: relative;
+    margin-bottom: 3rem;
+  }
+
+  .aboutImg {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    top: 0;
+    left: 0;
+  }
+
+  .aboutTextDiv {
+    width: 100%;
+    margin-top: 0;
+    padding: 1rem;
+  }
+
+  .name {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    top: auto !important;
+  }
+
+  .aboutTitle,
+  .aboutText {
+    margin-left: 0;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .galleryGrid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .contact {
+    gap: 2rem;
+    padding: 5rem 5rem;
+  }
+
+  .contactTitle {
+    font-size: 1.6rem;
+  }
+
+  .contactImgDiv img {
+    max-width: 15rem;
+  }
+
+  .contactText, .address, .phone, .email, .peakyBlinders {
+    font-size: 1.2rem;
+  }
+}
+
+
+@media (max-width: 450px) {
+  .galleryP {
+    padding: 5rem 3rem;
+  }
+
+  .contact {
+    gap: 2rem;
+    padding: 5rem 3rem;
+  }
+
+  .contactImgDiv img {
+    max-width: 12rem;
+  }
+}
+
+
+
 
 
